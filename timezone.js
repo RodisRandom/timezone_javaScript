@@ -1,4 +1,3 @@
-//i miss someone...
 
 const searchCountry = document.querySelector(`.searchCountry`);
 const submitButton = document.querySelector(`.submitButton`);
